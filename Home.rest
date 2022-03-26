@@ -1,1 +1,5 @@
 Welcome to the ubelt wiki!
+
+This is where some technical writeups will go.
+
+The first one is about import time. See https://github.com/Erotemic/ubelt/wiki/Ubelt-Import-Time for more information.
